@@ -1,0 +1,221 @@
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+.root { font-family: var(--font-sans), sans-serif; color: var(--color-text-primary); padding: 2rem 1.5rem; }
+.doc-header { text-align: center; margin-bottom: 2.5rem; padding-bottom: 1.5rem; border-bottom: 0.5px solid var(--color-border-tertiary); }
+.doc-eyebrow { font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-text-secondary); margin-bottom: 0.6rem; }
+.doc-title { font-family: var(--font-serif), serif; font-size: 18px; font-weight: 500; line-height: 1.45; color: var(--color-text-primary); max-width: 500px; margin: 0 auto; }
+.partie { margin-bottom: 2.5rem; }
+.partie-header { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 1rem; padding: 0.85rem 1.1rem; border-radius: var(--border-radius-lg); border: 0.5px solid; }
+.p1 .partie-header { background: #EEEDFE; border-color: #AFA9EC; }
+.p2 .partie-header { background: #E1F5EE; border-color: #5DCAA5; }
+.partie-num { font-size: 11px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; padding: 2px 7px; border-radius: 4px; white-space: nowrap; margin-top: 2px; }
+.p1 .partie-num { background: #AFA9EC; color: #3C3489; }
+.p2 .partie-num { background: #5DCAA5; color: #085041; }
+.partie-title { font-size: 14px; font-weight: 500; line-height: 1.4; }
+.p1 .partie-title { color: #3C3489; }
+.p2 .partie-title { color: #085041; }
+.chapitres { display: flex; flex-direction: column; gap: 1rem; }
+.chapitre { border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); background: var(--color-background-primary); overflow: hidden; }
+.chap-header { display: flex; align-items: center; gap: 10px; padding: 0.8rem 1.1rem; border-bottom: 0.5px solid var(--color-border-tertiary); cursor: pointer; user-select: none; }
+.chap-header:hover { background: var(--color-background-secondary); }
+.chap-num { font-size: 11px; font-weight: 500; color: var(--color-text-secondary); white-space: nowrap; }
+.chap-title { font-size: 13.5px; font-weight: 500; flex: 1; }
+.toggle { font-size: 12px; color: var(--color-text-tertiary); transition: transform 0.2s; }
+.sec { padding: 0.6rem 1.1rem 0.6rem 2.2rem; border-bottom: 0.5px solid var(--color-border-tertiary); }
+.sec:last-child { border-bottom: none; }
+.sec-label { font-size: 11px; font-weight: 500; color: var(--color-text-secondary); margin-bottom: 2px; }
+.sec-title { font-size: 13px; font-weight: 500; margin-bottom: 0.4rem; }
+.pts { list-style: none; display: flex; flex-direction: column; gap: 3px; }
+.pts li { font-size: 12px; color: var(--color-text-secondary); padding-left: 0.9rem; position: relative; line-height: 1.5; }
+.pts li::before { content: "·"; position: absolute; left: 0; color: var(--color-text-tertiary); }
+</style>
+
+<div class="root">
+  <div class="doc-header">
+    <p class="doc-eyebrow">Plan de mémoire — version allégée</p>
+    <h1 class="doc-title">Analyse financière des comptes consolidés : apport à la performance et à la décision — Cas LabelVie</h1>
+  </div>
+
+  <div class="partie p1">
+    <div class="partie-header">
+      <span class="partie-num">Partie I</span>
+      <p class="partie-title">Cadre théorique de l'analyse financière des comptes consolidés</p>
+    </div>
+    <div class="chapitres">
+
+      <div class="chapitre">
+        <div class="chap-header" onclick="toggle(this)">
+          <span class="chap-num">Chap. 1</span>
+          <span class="chap-title">Fondements et enjeux de l'analyse financière consolidée</span>
+          <span class="toggle">▾</span>
+        </div>
+        <div class="chap-body">
+          <div class="sec">
+            <p class="sec-label">Section 1.1</p>
+            <p class="sec-title">Définition et spécificités</p>
+            <ul class="pts">
+              <li>Distinction entre analyse individuelle et analyse consolidée</li>
+              <li>Vision économique du groupe vs. entités juridiques</li>
+              <li>Spécificités techniques : éliminations intra-groupe, retraitements, homogénéisation</li>
+            </ul>
+          </div>
+          <div class="sec">
+            <p class="sec-label">Section 1.2</p>
+            <p class="sec-title">Finalités et parties prenantes</p>
+            <ul class="pts">
+              <li>Évaluation de la rentabilité, solvabilité et création de valeur</li>
+              <li>Apport à la décision stratégique et au pilotage de la performance</li>
+              <li>Rôle central du DAF dans la production et l'exploitation de l'information financière</li>
+              <li>Limites de l'analyse classique face aux groupes complexes</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="chapitre">
+        <div class="chap-header" onclick="toggle(this)">
+          <span class="chap-num">Chap. 2</span>
+          <span class="chap-title">Outils et méthodes d'analyse des comptes consolidés</span>
+          <span class="toggle">▾</span>
+        </div>
+        <div class="chap-body">
+          <div class="sec">
+            <p class="sec-label">Section 2.1</p>
+            <p class="sec-title">Analyse du bilan et de la structure financière</p>
+            <ul class="pts">
+              <li>Lecture du bilan consolidé : FRNG, BFR, trésorerie nette</li>
+              <li>Ratios d'endettement, d'autonomie financière et de solvabilité</li>
+            </ul>
+          </div>
+          <div class="sec">
+            <p class="sec-label">Section 2.2</p>
+            <p class="sec-title">Analyse du compte de résultat et de la rentabilité</p>
+            <ul class="pts">
+              <li>Soldes Intermédiaires de Gestion (SIG) : marge brute, EBE, résultat d'exploitation</li>
+              <li>Indicateurs clés : EBITDA, ROA, ROE et effet de levier financier</li>
+            </ul>
+          </div>
+          <div class="sec">
+            <p class="sec-label">Section 2.3</p>
+            <p class="sec-title">Analyse des flux et retraitements consolidés</p>
+            <ul class="pts">
+              <li>Tableau des flux de trésorerie : exploitation, investissement, financement</li>
+              <li>Capacité d'autofinancement et cash flow libre</li>
+              <li>Retraitements et éliminations intra-groupe : impacts sur l'analyse</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="partie p2" style="margin-top:1.5rem;">
+    <div class="partie-header">
+      <span class="partie-num">Partie II</span>
+      <p class="partie-title">Apport de l'analyse financière consolidée à la performance et à la décision chez LabelVie</p>
+    </div>
+    <div class="chapitres">
+
+      <div class="chapitre">
+        <div class="chap-header" onclick="toggle(this)">
+          <span class="chap-num">Chap. 3</span>
+          <span class="chap-title">Présentation du groupe LabelVie et méthodologie</span>
+          <span class="toggle">▾</span>
+        </div>
+        <div class="chap-body">
+          <div class="sec">
+            <p class="sec-label">Section 3.1</p>
+            <p class="sec-title">Présentation du groupe</p>
+            <ul class="pts">
+              <li>Historique, activité et positionnement dans la grande distribution marocaine</li>
+              <li>Structure : filiales, périmètre de consolidation et gouvernance financière</li>
+            </ul>
+          </div>
+          <div class="sec">
+            <p class="sec-label">Section 3.2</p>
+            <p class="sec-title">Méthodologie et sources</p>
+            <ul class="pts">
+              <li>Outils et ratios retenus, période d'analyse</li>
+              <li>Présentation synthétique des états financiers consolidés mobilisés</li>
+              <li>Limites méthodologiques</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="chapitre">
+        <div class="chap-header" onclick="toggle(this)">
+          <span class="chap-num">Chap. 4</span>
+          <span class="chap-title">Diagnostic financier du groupe LabelVie</span>
+          <span class="toggle">▾</span>
+        </div>
+        <div class="chap-body">
+          <div class="sec">
+            <p class="sec-label">Section 4.1</p>
+            <p class="sec-title">Performance et rentabilité consolidée</p>
+            <ul class="pts">
+              <li>Évolution du chiffre d'affaires et analyse des SIG consolidés</li>
+              <li>Étude des marges, du ROA, du ROE et de l'effet de levier</li>
+            </ul>
+          </div>
+          <div class="sec">
+            <p class="sec-label">Section 4.2</p>
+            <p class="sec-title">Structure financière et solvabilité</p>
+            <ul class="pts">
+              <li>Équilibre financier : FRNG, BFR, trésorerie nette</li>
+              <li>Ratios d'endettement et appréciation du risque financier</li>
+            </ul>
+          </div>
+          <div class="sec">
+            <p class="sec-label">Section 4.3</p>
+            <p class="sec-title">Cycle d'exploitation et gestion de trésorerie</p>
+            <ul class="pts">
+              <li>Indicateurs du cycle : DSO, DPO, rotation des stocks</li>
+              <li>Analyse des flux de trésorerie et cash flow libre</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="chapitre">
+        <div class="chap-header" onclick="toggle(this)">
+          <span class="chap-num">Chap. 5</span>
+          <span class="chap-title">Synthèse et recommandations stratégiques</span>
+          <span class="toggle">▾</span>
+        </div>
+        <div class="chap-body">
+          <div class="sec">
+            <p class="sec-label">Section 5.1</p>
+            <p class="sec-title">Synthèse du diagnostic</p>
+            <ul class="pts">
+              <li>Points forts et leviers de performance identifiés</li>
+              <li>Points faibles, zones de risque et benchmarking sectoriel</li>
+            </ul>
+          </div>
+          <div class="sec">
+            <p class="sec-label">Section 5.2</p>
+            <p class="sec-title">Limites du pilotage actuel et recommandations</p>
+            <ul class="pts">
+              <li>Insuffisances du reporting financier et impacts sur la décision</li>
+              <li>Optimisation du BFR et de la trésorerie</li>
+              <li>Renforcement des outils de pilotage (ERP de type SAP)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script>
+function toggle(h) {
+  const b = h.nextElementSibling;
+  const i = h.querySelector('.toggle');
+  const hidden = b.style.display === 'none';
+  b.style.display = hidden ? '' : 'none';
+  i.style.transform = hidden ? 'rotate(0deg)' : 'rotate(-90deg)';
+}
+</script>
